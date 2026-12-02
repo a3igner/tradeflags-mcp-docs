@@ -1,9 +1,9 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
-  "name": "com.tradeflags.api/trade-flags-mcp",
+  "name": "com.tradeflags/trade-flags-mcp",
   "title": "TradeFlags — HK stocks & US stocks: Breadth, Volatility & Accumulator Pricing",
-  "description": "Read-only market data for Hong Kong and US equities: breadth indicators, volatility surfaces, option skew, sentiment and on-demand accumulator/OTC pricing.",
-  "version": "1.0.0",
+  "description": "Independent OTC accumulator pricing vs brokers/IBs + agent-ready HK/US market data.",
+  "version": "1.1.0",
   "remotes": [
     {
       "type": "streamable-http",
