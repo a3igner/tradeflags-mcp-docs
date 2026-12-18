@@ -1,8 +1,6 @@
 # TradeFlags — HK stocks & US stocks: Breadth, Volatility & Accumulator Pricing
 
 [![TradeFlags — HK stocks & US stocks: Breadth, Volatility & Accumulator Pricing MCP connector – tool definition quality and endpoint health on Glama](https://glama.ai/mcp/connectors/com.tradeflags/trade-flags-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.tradeflags/trade-flags-mcp)
-
-[![Tool definition quality and endpoint health on Glama](https://glama.ai/mcp/connectors/com.tradeflags.api/trade-flags-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.tradeflags.api/trade-flags-mcp)
 [![mcptry](https://mcptry.com/badge/com.tradeflags/trade-flags-mcp)](https://mcptry.com/servers/com.tradeflags/trade-flags-mcp)
 
 Read-only market data for Hong Kong and US equities, delivered over the Model
@@ -128,7 +126,7 @@ Pricing: [tradeflags.com/pricing.php](https://tradeflags.com/pricing.php)
 
 ## Registry manifests
 
-- `server.json` — official MCP Registry manifest (namespace `com.tradeflags.api`).
+- `server.json` — official MCP Registry manifest (namespace `com.tradeflags`).
 - `smithery.yaml` — Smithery config schema.
 
 ## Documentation
