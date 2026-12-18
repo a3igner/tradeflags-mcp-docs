@@ -3,7 +3,30 @@
   "name": "com.tradeflags/trade-flags-mcp",
   "title": "TradeFlags — HK stocks & US stocks: Breadth, Volatility & Accumulator Pricing",
   "description": "Independent OTC accumulator pricing vs brokers/IBs + agent-ready HK/US market data.",
-  "version": "1.1.0",
+  "icons": [
+    {
+      "src": "https://tradeflags.com/icon/tradeflags-appicon-512x512.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "512x512"
+      ]
+    },
+    {
+      "src": "https://tradeflags.com/icon/tradeflags-appicon-256x256.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "256x256"
+      ]
+    },
+    {
+      "src": "https://tradeflags.com/icon/tradeflags-appicon-180x180.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "180x180"
+      ]
+    }
+  ],
+  "version": "1.2.0",
   "remotes": [
     {
       "type": "streamable-http",
@@ -21,5 +44,6 @@
   "repository": {
     "url": "https://github.com/a3igner/tradeflags-mcp-docs",
     "source": "github"
-  }
+  },
+  "websiteUrl": "https://tradeflags.com"
 }

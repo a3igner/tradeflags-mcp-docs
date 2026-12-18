@@ -3,6 +3,7 @@
 [![TradeFlags — HK stocks & US stocks: Breadth, Volatility & Accumulator Pricing MCP connector – tool definition quality and endpoint health on Glama](https://glama.ai/mcp/connectors/com.tradeflags/trade-flags-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.tradeflags/trade-flags-mcp)
 
 [![Tool definition quality and endpoint health on Glama](https://glama.ai/mcp/connectors/com.tradeflags.api/trade-flags-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.tradeflags.api/trade-flags-mcp)
+[![mcptry](https://mcptry.com/badge/com.tradeflags/trade-flags-mcp)](https://mcptry.com/servers/com.tradeflags/trade-flags-mcp)
 
 Read-only market data for Hong Kong and US equities, delivered over the Model
 Context Protocol — one streamable-HTTP endpoint, installable in Claude Code,
