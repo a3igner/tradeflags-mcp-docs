@@ -34,7 +34,7 @@ demo.
 
 ## What it serves
 
-37 tools across the catalogue, all read-only, idempotent and timestamped:
+38 tools across the catalogue, all read-only, idempotent and timestamped:
 
 - **Breadth & signals** — TRIN/Arms Index, McClellan, RASI, Hi-Lo, power ratio, TD Sequential, Parabolic SAR, Hindenburg Omen, signal outcomes.
 - **Volatility** — SVI-fitted volatility surfaces (index and per-stock), term structure, 25Δ skew, VHSI/VIX levels.

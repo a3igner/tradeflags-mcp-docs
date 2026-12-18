@@ -1,6 +1,6 @@
 # TradeFlags MCP — tools
 
-35 tools across 27 packages.
+38 tools across 30 packages.
 
 Every tool is read-only and returns an `as_of` timestamp.
 
@@ -92,3 +92,13 @@ Every tool is read-only and returns an `as_of` timestamp.
 - **vol_surface_hk__term_structure** — Per-stock implied-volatility term structure for a Hong Kong equity: ATM volatility and 25-delta skew per expiry, fitted, in volatility points.
 - **vol_surface_hk__surface** — One-dimensional slice of a single Hong Kong stock's fitted implied-volatility surface: an expiry returns the smile (IV vs strike); a strike returns the term (IV vs expiry). Fitted values only.
 - **vol_surface_hk__spot** — Current spot and days-to-expiry for the optionable Hong Kong equities, as of the latest snapshot session.
+
+## hidden-markov-regime
+- **hmm_regime__state** — The Hidden-Markov regime of the HK volatility gauge (VHSI): the 4-state regime (bear, trans-bear, trans-bull, bull) with its posterior probabilities and the one-step-ahead expected VHSI log-return and volatility.
+
+## universe-list
+- **universe__list** — List the Hong Kong equities this service covers: stock code, English and Chinese names, sector and optionability, so an agent can discover valid hk_ticker values instead of guessing.
+
+## service-health
+- **service__health** — Service identity, schema version, stage, and uptime in seconds.
+
